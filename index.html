@@ -350,6 +350,15 @@ nav {
 }
 .btn-download:hover { background: var(--gold-light); }
 
+/* ── ALTRI PROGETTI ── */
+.projects-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 36px; }
+.project-card { display: flex; flex-direction: column; }
+.project-img { width: 100%; aspect-ratio: 16/10; object-fit: cover; display: block; background: var(--stone-light); }
+.project-card .book-info { flex: 1; display: flex; flex-direction: column; align-items: flex-start; }
+.project-platforms { font-family: 'Bebas Neue', sans-serif; font-size: 12px; letter-spacing: 0.15em; color: var(--gold); margin-bottom: 10px; }
+.project-desc { font-size: 16px; line-height: 1.65; margin-bottom: 20px; }
+.project-card .btn-buy { margin-top: auto; }
+
 /* ── EMPTY STATE ── */
 .empty-state { text-align: center; padding: 80px 40px; }
 .empty-icon { font-family: 'Playfair Display', serif; font-size: 72px; color: rgba(201,168,76,0.1); font-weight: 900; margin-bottom: 20px; }
@@ -409,6 +418,14 @@ footer p { font-size: 13px; color: rgba(200,191,168,0.25); letter-spacing: 0.06e
   .autore-rule { margin: 0 auto 28px; }
 }
 
+/* Telefono: le cinque schede stanno su una riga; "Altri progetti" resta nella barra delle schede */
+@media (max-width: 700px) {
+  .nav-links .nav-progetti { display: none; }
+}
+@media (max-width: 560px) {
+  .tab-btn { flex: 1 1 auto; padding: 14px 2px; font-size: clamp(10px, 3vw, 12px); letter-spacing: 0.06em; white-space: nowrap; }
+}
+
 /* ── HERO SOCIAL LINKS ── */
 .hero-social {
   display: flex;
@@ -444,6 +461,7 @@ footer p { font-size: 13px; color: rgba(200,191,168,0.25); letter-spacing: 0.06e
     <a href="#" class="active" onclick="showTab('blog', event)">Blog</a>
     <a href="#" onclick="showTab('libri', event)">Libri</a>
     <a href="#" onclick="showTab('download', event)">Download</a>
+    <a href="#" class="nav-progetti" onclick="showTab('progetti', event)">Altri progetti</a>
     <a href="#" onclick="showTab('autore', event)">Chi Sono</a>
   </div>
 </nav>
@@ -478,6 +496,7 @@ footer p { font-size: 13px; color: rgba(200,191,168,0.25); letter-spacing: 0.06e
   <button class="tab-btn active" id="tab-blog" onclick="showTab('blog', event)">Blog</button>
   <button class="tab-btn" id="tab-libri" onclick="showTab('libri', event)">I Miei Libri</button>
   <button class="tab-btn" id="tab-download" onclick="showTab('download', event)">Download</button>
+  <button class="tab-btn" id="tab-progetti" onclick="showTab('progetti', event)">Altri progetti</button>
   <button class="tab-btn" id="tab-autore" onclick="showTab('autore', event)">Chi Sono</button>
 </div>
 
@@ -551,6 +570,45 @@ footer p { font-size: 13px; color: rgba(200,191,168,0.25); letter-spacing: 0.06e
   </div>
 </div>
 
+<!-- ALTRI PROGETTI TAB -->
+<div class="tab-panel" id="panel-progetti">
+  <div style="max-width:1120px; margin:0 auto; padding:64px 40px;">
+    <div class="books-section-header">
+      <div class="books-section-label">Giochi e app su GitHub</div>
+      <div class="books-section-title">Altri progetti</div>
+    </div>
+    <div class="projects-grid">
+      <div class="book-card project-card">
+        <a href="https://github.com/fabioscrive/Full-Luna" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://raw.githubusercontent.com/fabioscrive/Full-Luna/HEAD/docs/splash.png" alt="" class="project-img" loading="lazy" onerror="this.style.display='none'"></a>
+        <div class="book-info">
+          <div class="book-title">Full-Luna!</div>
+          <div class="project-platforms">Steam Deck · Retroid con Armada OS</div>
+          <p class="project-desc">Client gratuito e non ufficiale per giocare con Amazon Luna usando il pad, senza aprire il browser.</p>
+          <a href="https://github.com/fabioscrive/Full-Luna" target="_blank" rel="noopener" class="btn-buy" aria-label="Full-Luna! su GitHub">Vai su GitHub</a>
+        </div>
+      </div>
+      <div class="book-card project-card">
+        <a href="https://github.com/fabioscrive/Full-Box" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://raw.githubusercontent.com/fabioscrive/Full-Box/HEAD/docs/splash.png" alt="" class="project-img" loading="lazy" onerror="this.style.display='none'"></a>
+        <div class="book-info">
+          <div class="book-title">Full-Box!</div>
+          <div class="project-platforms">Steam Deck · Retroid con Armada OS</div>
+          <p class="project-desc">Client gratuito e non ufficiale per giocare con Xbox Cloud Gaming usando il pad, senza aprire il browser. È basato su Full-Luna!</p>
+          <a href="https://github.com/fabioscrive/Full-Box" target="_blank" rel="noopener" class="btn-buy" aria-label="Full-Box! su GitHub">Vai su GitHub</a>
+        </div>
+      </div>
+      <div class="book-card project-card">
+        <a href="https://github.com/fabioscrive/Tumbulella" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://raw.githubusercontent.com/fabioscrive/Tumbulella/HEAD/schermate/1-titolo.png" alt="" class="project-img" loading="lazy" onerror="this.style.display='none'"></a>
+        <div class="book-info">
+          <div class="book-title">'A tumbulella!</div>
+          <div class="project-platforms">Windows · Steam Deck · Android</div>
+          <p class="project-desc">La tombola napoletana in stile 16-bit: il panariello gira, tira fuori il numero e una voce lo annuncia con la smorfia.</p>
+          <a href="https://github.com/fabioscrive/Tumbulella" target="_blank" rel="noopener" class="btn-buy" aria-label="'A tumbulella! su GitHub">Vai su GitHub</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
 <!-- AUTORE TAB -->
 <div class="tab-panel" id="panel-autore">
   <div style="max-width:900px; margin:0 auto; padding:64px 40px;">
@@ -572,6 +630,7 @@ footer p { font-size: 13px; color: rgba(200,191,168,0.25); letter-spacing: 0.06e
     <a href="#" onclick="showTab('blog', event)">Blog</a>
     <a href="#" onclick="showTab('libri', event)">I Miei Libri</a>
     <a href="#" onclick="showTab('download', event)">Download</a>
+    <a href="#" onclick="showTab('progetti', event)">Altri progetti</a>
     <a href="#" onclick="showTab('autore', event)">Chi Sono</a>
   </div>
   <p>© 2025 Fabio Bisesti · Tutti i diritti riservati</p>
