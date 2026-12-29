@@ -1,6 +1,16 @@
 {
   "posts": [
     {
+      "id": "id-1798566823295-84i7x",
+      "title": "Altri Progetti",
+      "body": "Ho aggiunto una nuova area del blog \"Altri progetti\", qui troveranno spazio i miei espserimenti in termini di programmazione, gaming e tutto ciò che mi passerà per la testa.<div>Fateci un giro ogni tanto!</div><div><br></div>",
+      "category": "Altro",
+      "date": "2026-12-29",
+      "published": true,
+      "coverImg": "",
+      "photos": []
+    },
+    {
       "id": "id-1790616849776-rk98k",
       "title": "i-MUSA - Il nuovo romanzo in uscita il primo ottobre.",
       "body": "<h3>La campagna su bookabook è finita, purtroppo non ho raggiunto l'obiettivo. I diritti tornano a me e chi aveva pre-ordinato verrà rimborsato a breve.&nbsp;</h3><h2>i-MUSA esce su Amazon a partire dal 1° ottobre in tutti i formati.</h2><h3>già da ora è possibile prenotare l'ebook o acquistare in anteprima la versione in copertina rigida di lusso.</h3><div><ul><li>ebook a 1 euo</li><li>Brossura 6,99 euro</li><li>Edizione lusso 13,99</li></ul><div><br></div></div><div>Grazie a tutti quelli che hanno creduto nel progetto.&nbsp;</div><blockquote><a href=\"https://fabioscrive.github.io/imusa/\">https://fabioscrive.github.io/imusa/</a><br></blockquote><div><br></div>",
@@ -156,5 +166,5 @@
     "photo": "https://i.postimg.cc/c4XjssZp/autore-B-N.jpg"
   },
   "downloads": [],
-  "lastUpdated": "2026-11-07T10:02:36.413Z"
+  "lastUpdated": "2026-12-29T17:55:39.083Z"
 }
